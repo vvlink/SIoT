@@ -4,7 +4,7 @@ recommonmark
 myst-parser
 sphinx-copybutton
 sphinx_markdown_tables>=0.0.16
-docutils==0.16.0
+docutils==0.23.1
 markdown>=3.4.0
 myst-parser
 urllib3<2.0.0
